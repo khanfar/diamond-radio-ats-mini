@@ -5,15 +5,19 @@ Official firmware releases for the **Diamond Radio ATS Mini** receiver.
 - Product and Diamond-specific modifications: **M Khanfar**
 - Distribution: **freeware**; Diamond-specific source code is not distributed
 - Official website: **[diamondradio.web.app](https://diamondradio.web.app/)**
-- Current public firmware version: **1.0.8 — Build 10**
+- Current public firmware version: **1.0.9 — Build 11**
 
 This repository contains release binaries, update metadata, checksums, and license notices only. It is not a source-code repository.
 
-## Latest update — Build 10
+## Latest update — Build 11
 
-This maintenance release improves the reliability of **EiBi downloads**, including transmitter information, and the **Propagation**, **Forecast**, and **Weather** features. No additional settings or hardware changes are required. Connect to internet-enabled Wi-Fi and use the features normally.
+Diamond Radio ATS Mini **v1.0.9 build 11** adds optional regional band plans, smoother and more flexible tuning, per-band reception memory, AIR downconverter support, manual QTH entry, expanded Quick List controls, decoder improvements, USB/LAN screenshots, and a new collection of spectrum and waterfall presentations.
 
-See [`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the user-facing update notes and installation guidance.
+The main-screen signal box now offers **GRAPH, WATERFALL, SPECTRUM, RIDGE 3D, NEON BARS, DUAL TRACE, ZERO CENTER, and BAND FLOW**. Double-press the tuning knob from the main screen to open the full-screen visualizations, then hold to move between them.
+
+**JTTY remains available as an experimental feature for testing. WSPR is incomplete and is not available in this release.**
+
+See [`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the complete user-facing feature list, usage instructions, known limitations, and installation guidance.
 
 ## Online USB tools
 

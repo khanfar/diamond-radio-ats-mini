@@ -1,2 +1,2 @@
-3fc658096e88ae59bf0749568e2e4330b4fe1a28aa44f079f02c0ef23be848c4  diamond-mini-16mb.bin
-80171b7b28ff86fe5fa855584d4ba4398efbc04f8daf6a7f7f5d7c7fd2cb21c9  diamond-mini-8mb.bin
+923ff2bc0c1617e04df8d7893ca83b9d3ca2135bceff4ec40fee558ba5a30fd8  diamond-mini-16mb.bin
+68e806eedffb454b0a49210e29e228ef0d8879e5c4ada0dd50a0f389ae9cad4b  diamond-mini-8mb.bin
