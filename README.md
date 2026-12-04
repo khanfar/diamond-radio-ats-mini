@@ -5,19 +5,25 @@ Official firmware releases for the **Diamond Radio ATS Mini** receiver.
 - Product and Diamond-specific modifications: **M Khanfar**
 - Distribution: **freeware**; Diamond-specific source code is not distributed
 - Official website: **[diamondradio.web.app](https://diamondradio.web.app/)**
-- Current public firmware version: **1.0.9 — Build 11**
+- Current public firmware version: **1.1.0 — Build 12**
 
 This repository contains release binaries, update metadata, checksums, and license notices only. It is not a source-code repository.
 
-## Latest update — Build 11
+## Latest update — Build 12
 
-Diamond Radio ATS Mini **v1.0.9 build 11** adds optional regional band plans, smoother and more flexible tuning, per-band reception memory, AIR downconverter support, manual QTH entry, expanded Quick List controls, decoder improvements, USB/LAN screenshots, and a new collection of spectrum and waterfall presentations.
+Diamond Radio ATS Mini **v1.1.0 build 12** introduces **119 built-in Internet Radio stations**, seven language groups, direct station lists, favorites, up to 16 saved custom stations, and improved playback and connection recovery.
 
-The main-screen signal box now offers **GRAPH, WATERFALL, SPECTRUM, RIDGE 3D, NEON BARS, DUAL TRACE, ZERO CENTER, and BAND FLOW**. Double-press the tuning knob from the main screen to open the full-screen visualizations, then hold to move between them.
+Choose from **BBC WORLD SERVICE, ALL LANGUAGES**, the seven language groups, and **CUSTOM STATIONS**. Open **MENU → INTERNET RADIO**, select a group, then press a station to listen. Rotate for volume, click for the station list, and hold for playback actions.
 
-**JTTY remains available as an experimental feature for testing. WSPR is incomplete and is not available in this release.**
+Before listening, ensure Wi-Fi has active internet and set **Settings → WI-FI DEMAND → OFF**. Stay close to the router; with a metal case, use the radio in the same room where practical. Removing the telescopic RF antenna during Internet Radio listening is recommended to reduce local FM interference; reconnect it for normal radio reception.
 
-See [`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the complete user-facing feature list, usage instructions, known limitations, and installation guidance.
+Custom MP3 stations can be added, edited, played, and deleted from the radio's local **`/iradio`** LAN page and are saved inside the radio.
+
+**Internet TV is coming soon and is not included in this release.** No TV application image is published here.
+
+**JTTY remains experimental. WSPR is incomplete and unavailable.**
+
+See [`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the complete station totals, usage instructions, known limitations, and installation guidance.
 
 ## Online USB tools
 
