@@ -1,79 +1,34 @@
-# Diamond Radio ATS Mini 1.1.0 — Build 12
+# Diamond Radio ATS Mini 1.1.1 — Build 13
 
-Diamond Radio ATS Mini **v1.1.0 build 12** introduces a much larger Internet Radio experience, with **119 built-in stations**, simple station-group browsing, favorites, saved custom stations, and playback and reconnection improvements.
+Diamond Radio ATS Mini **v1.1.1 build 13** adds generic companion add-on support and a set of receiver tuning, navigation, and persistence improvements. This package contains only the Diamond Radio receiver application.
 
-**Internet TV is coming soon. It is not included in this release.** This package contains only the Diamond Radio receiver application.
+## Receiver improvements
 
-## Internet Radio
+- **ADD-ONS** detects compatible ABI 1 companions in the opposite OTA slot and launches them through a checksummed one-time handoff.
+- **VFO A/B** preserves each VFO's band, frequency, mode, and receiver state. The action is available after VOLUME and in Quick Set.
+- Corrected **LSB BFO sign** and displayed tuning frequency.
+- Added **25, 50, and 100 kHz AM/SW STEP** choices while preserving existing saved step indexes.
+- Added **15-minute UTC offset** choices.
+- Added continuous **SW ALL seek** and persistent Quick Set options.
+- **AIR LO** covers 100–117 MHz; **CB** coverage extends through 27.995 MHz.
+- Receiver state is restored after decoder sessions.
 
-- **119 built-in stations** are ready to browse on the radio.
-- **Seven language groups** make it easy to find stations without an extra category screen.
-- **Ten station-group choices** are available: **BBC WORLD SERVICE, ALL LANGUAGES, ARABIC, ENGLISH, TURKISH, RUSSIAN, GERMAN, FRENCH, ITALIAN, and CUSTOM STATIONS**.
-- Selecting a language opens its complete station list directly.
-- **Favorites** can be added or removed from the playback actions menu and are saved on the radio.
-- **Up to 16 custom MP3 stations** can be stored on the radio. Custom stations can be added, edited, played, and deleted through the radio's local LAN page.
-- **More reliable listening** through improved buffering, connection recovery, and handling of short stream interruptions.
-- **Cleaner playback screen** with the station, stream title, state, and volume kept easy to read.
-- The previous station-list memory problem has been corrected, including when opening large groups.
+## Separate add-ons
 
-### Station library by language
+Internet Radio, Internet TV, and IP Camera are available from [Diamond Radio ATS Mini Add-ons](https://github.com/khanfar/diamond-radio-ats-mini-addons). They are not embedded in this receiver image.
 
-| Language group | Built-in stations |
-| --- | ---: |
-| Arabic | 20 |
-| English | 24 |
-| Turkish | 15 |
-| Russian | 22 |
-| German | 12 |
-| French | 14 |
-| Italian | 12 |
-| **Total** | **119** |
+1. Install Diamond Radio v1.1.1 or newer.
+2. In Diamond Dual Boot, configure Wi-Fi and open **SETTINGS → INSTALL ADD-ONS**.
+3. Install the selected companion into the slot opposite Diamond Radio.
+4. Boot Diamond Radio and open **ADD-ONS**.
 
-The dedicated BBC World Service group is an additional way to reach its included service; it is not an extra station beyond the total above. **ALL LANGUAGES** shows the complete library. Station availability and stream quality depend on each provider and your internet connection. This player supports compatible **MP3 streams**, not every streaming format.
-
-## Before listening
-
-1. Connect the ATS Mini to a Wi-Fi network with **active internet access**.
-2. Open **Settings → WI-FI DEMAND** and set it to **OFF**. Internet Radio needs a continuous connection while listening.
-3. Keep the radio close to the router. If your radio has a **metal case**, use it in the **same room as the router** where practical for a stronger connection.
-4. For cleaner Internet Radio audio, it is recommended to **remove the telescopic RF antenna while using Internet Radio** to reduce interference from local FM broadcasts. Reconnect it for normal radio reception.
-
-Internet Radio uses your network connection. Ordinary radio reception and locally running decoders do not depend on Internet Radio being active.
-
-## Listen on the ATS Mini
-
-1. Open **MENU → INTERNET RADIO**.
-2. Rotate to choose a station group and press to open it.
-3. Rotate through the station list and press to start listening.
-4. While playing:
-   - **Rotate:** change volume.
-   - **Single click:** return to the station list.
-   - **Hold:** open **INTERNET RADIO ACTIONS**.
-5. From the station list, **hold** to return to station groups.
-
-The playback actions menu provides **STATION LIST, STATION GROUPS, ADD/REMOVE FAVORITE, STREAM INFORMATION, CHANGE LOCAL FM, EXIT INTERNET RADIO, and BACK TO PLAYBACK**.
-
-If local FM interference is present, try **CHANGE LOCAL FM**. Use **EXIT INTERNET RADIO** to restore the previous receiver state.
-
-## Add or manage custom stations
-
-1. Connect your phone or computer to the same local network as the ATS Mini.
-2. Open the radio's displayed IP address, followed by **`/iradio`**, in a browser. For example: `http://RADIO-IP/iradio`.
-3. Under **Add custom station**, enter a name, a compatible primary MP3 URL, and an optional alternate URL.
-4. Saved stations appear in **CUSTOM STATIONS** on the radio and under **My stations** on the LAN page.
-5. Use the LAN page to **PLAY, EDIT, or DELETE** saved custom stations. Stop a custom station before editing or deleting it.
-
-Custom stations and favorites are stored inside the ATS Mini and remain available without rebuilding the firmware. Their streams still require internet access when played.
-
-## Internet TV status
-
-**Internet TV will be released soon.** The separate TV companion is still being tested and improved and is deliberately **not included** in v1.1.0. No TV application image is attached to this release.
+Only one companion can occupy that slot at a time; installing another replaces the previous companion. Companions must be launched from Diamond Radio and are not standalone receiver firmware. Internet TV and IP Camera remain test packages, and TV audio underruns/video pauses remain open limitations.
 
 ## Existing decoder and PC Control notices
 
-- **JTTY** remains available as an experimental feature for testing.
+- **JTTY** remains experimental.
 - **WSPR** remains incomplete and unavailable; its visible entry is intentionally non-clickable.
-- ATS Mini PC Control and FT8 browser integration remain under development. Closing or reloading the final browser tab that owns the Mini USB connection can reboot the radio. Keep the original control tab open while using it and open other website links in new tabs. This notice concerns the Mini integration, not ATS-25 support.
+- ATS Mini PC Control and FT8 browser integration remain under development. Closing or reloading the final browser tab that owns the Mini USB connection can reboot the radio. Keep the original control tab open while using it and open other website links in new tabs.
 
 ## How to update
 
@@ -103,4 +58,4 @@ The **[Diamond Radio ATS Mini Offline Tool](https://github.com/khanfar/diamond-r
 - `SHA256SUMS.txt` — download verification hashes
 - `diamond-mini-licenses.zip` — license and third-party notices
 
-Older releases remain available. No Diamond source code and no Internet TV application are included in this binary release repository.
+Older releases remain available. No Diamond source code or companion application is included in this binary release repository.
